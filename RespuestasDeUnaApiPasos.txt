@@ -1,0 +1,113 @@
+// Petición a una API externa (Digimon o Cualquier otra API)
+// Pasos recomendados:
+
+// 1. Definir el endpoint de la API
+// 2. Crear o reutilizar una instancia de HttpClient (NO cerrarla manualmente)
+// 3. Realizar una petición GET asíncrona
+// 4. Comprobar que la respuesta sea correcta (StatusCode)
+// 5. Leer el contenido de la respuesta como string (JSON)
+// 6. Crear el modelo que represente los datos (Models/Digimon.cs)
+// 7. Parsear / deserializar el JSON al modelo
+// 8. Validar los datos obtenidos (null, listas vacías, etc.)
+// 9. Mostrar la información procesada en consola
+// 10. Manejar excepciones (HttpRequestException, JsonException, etc.)
+// 11. (Opcional) Aplicar lógica adicional (filtrar, buscar, guardar, etc.)
+
+
+Guía C# — Petición GET a una API (Digimon) — Pasos explicados
+1) Definir el endpoint (URL) de la API
+
+Antes de programar, necesitas saber a qué URL vas a llamar.
+Ejemplo: una URL base y, si aplica, una ruta extra (/name/{name}, etc.).
+Esto evita “URLs mágicas” repartidas por el código y facilita cambios.
+
+2) Crear o reutilizar una instancia de HttpClient (NO cerrarla manualmente)
+
+HttpClient es el objeto que hace las llamadas HTTP.
+Buena práctica: reutilizarlo (por ejemplo static) para evitar problemas de rendimiento y sockets.
+No es recomendable crear y destruir HttpClient en cada petición.
+
+3) Realizar una petición GET asíncrona
+
+Una llamada a API tarda tiempo (red). Por eso se usa async/await.
+Haces un GET para pedir datos:
+
+El servidor responde con un código (200, 404, 500, etc.)
+
+Y normalmente devuelve JSON.
+
+4) Comprobar que la respuesta sea correcta (StatusCode / IsSuccessStatusCode)
+
+Aunque la petición “no falle”, puede venir con error:
+
+404 (no encontrado)
+
+500 (error del servidor)
+
+400 (petición mal hecha)
+Por eso se revisa el estado antes de intentar leer o procesar el JSON.
+
+5) Leer el contenido de la respuesta como string (JSON crudo)
+
+El servidor devuelve un “cuerpo” (body).
+Normalmente es un texto JSON, así que primero lo lees como string.
+Esto te permite:
+
+Ver qué devuelve realmente la API
+
+Depurar cuando hay errores de modelo o parseo
+
+6) Crear el/los modelos que representen los datos (Models/Digimon.cs)
+
+Un modelo es una clase C# con propiedades que coinciden con la estructura del JSON.
+Esto sirve para deserializar el JSON a objetos reales.
+Regla clave: el modelo debe reflejar el JSON real (objetos, listas, nombres de campos, etc.).
+
+7) Deserializar (parsear) el JSON al modelo
+
+Aquí conviertes el string JSON en un Digimon o List<Digimon>.
+Si el JSON no coincide con el modelo, puede fallar o dar datos null/vacíos.
+Esto es el paso que transforma “texto” en “datos usables”.
+
+8) Validar los datos obtenidos (null, lista vacía, propiedades faltantes)
+
+Aunque la API responda 200, puede devolver:
+
+lista vacía
+
+propiedades nulas
+
+estructura distinta según el endpoint
+Validar evita que el programa reviente con NullReferenceException.
+
+9) Mostrar la información procesada en consola
+
+Ya con objetos C# válidos, muestras datos “bonitos”:
+
+nombre, nivel, etc.
+Mejor mostrar datos seleccionados que imprimir todo el JSON crudo.
+
+10) Manejar excepciones (errores reales)
+
+Hay errores típicos:
+
+HttpRequestException (fallo de red, URL mal, servidor caído)
+
+TaskCanceledException (timeout)
+
+JsonException (JSON inválido o modelo incompatible)
+Se capturan para informar bien y no romper el programa.
+
+11) (Opcional) Lógica adicional con los datos
+
+Con los datos ya cargados puedes hacer funcionalidades:
+
+buscar por nombre
+
+filtrar por nivel
+
+paginar resultados (si aplica)
+
+guardar favoritos en JSON
+
+etc.

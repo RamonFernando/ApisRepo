@@ -1,0 +1,15 @@
+C:\Users\Ramon\Ramon Dropbox\Ramon Perez\PC\Desktop\Apis\ApiStarWarsV1\bin\Debug\net10.0\ApiStarWarsV1.exe
+C:\Users\Ramon\Ramon Dropbox\Ramon Perez\PC\Desktop\Apis\ApiStarWarsV1\bin\Debug\net10.0\ApiStarWarsV1.deps.json
+C:\Users\Ramon\Ramon Dropbox\Ramon Perez\PC\Desktop\Apis\ApiStarWarsV1\bin\Debug\net10.0\ApiStarWarsV1.runtimeconfig.json
+C:\Users\Ramon\Ramon Dropbox\Ramon Perez\PC\Desktop\Apis\ApiStarWarsV1\bin\Debug\net10.0\ApiStarWarsV1.dll
+C:\Users\Ramon\Ramon Dropbox\Ramon Perez\PC\Desktop\Apis\ApiStarWarsV1\bin\Debug\net10.0\ApiStarWarsV1.pdb
+C:\Users\Ramon\Ramon Dropbox\Ramon Perez\PC\Desktop\Apis\ApiStarWarsV1\obj\Debug\net10.0\ApiStarWarsV1.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Ramon\Ramon Dropbox\Ramon Perez\PC\Desktop\Apis\ApiStarWarsV1\obj\Debug\net10.0\ApiStarWarsV1.AssemblyInfoInputs.cache
+C:\Users\Ramon\Ramon Dropbox\Ramon Perez\PC\Desktop\Apis\ApiStarWarsV1\obj\Debug\net10.0\ApiStarWarsV1.AssemblyInfo.cs
+C:\Users\Ramon\Ramon Dropbox\Ramon Perez\PC\Desktop\Apis\ApiStarWarsV1\obj\Debug\net10.0\ApiStarWarsV1.csproj.CoreCompileInputs.cache
+C:\Users\Ramon\Ramon Dropbox\Ramon Perez\PC\Desktop\Apis\ApiStarWarsV1\obj\Debug\net10.0\ApiStarWarsV1.sourcelink.json
+C:\Users\Ramon\Ramon Dropbox\Ramon Perez\PC\Desktop\Apis\ApiStarWarsV1\obj\Debug\net10.0\ApiStarWarsV1.dll
+C:\Users\Ramon\Ramon Dropbox\Ramon Perez\PC\Desktop\Apis\ApiStarWarsV1\obj\Debug\net10.0\refint\ApiStarWarsV1.dll
+C:\Users\Ramon\Ramon Dropbox\Ramon Perez\PC\Desktop\Apis\ApiStarWarsV1\obj\Debug\net10.0\ApiStarWarsV1.pdb
+C:\Users\Ramon\Ramon Dropbox\Ramon Perez\PC\Desktop\Apis\ApiStarWarsV1\obj\Debug\net10.0\ApiStarWarsV1.genruntimeconfig.cache
+C:\Users\Ramon\Ramon Dropbox\Ramon Perez\PC\Desktop\Apis\ApiStarWarsV1\obj\Debug\net10.0\ref\ApiStarWarsV1.dll
